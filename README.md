@@ -60,6 +60,10 @@ Meu foco hoje:
 <!-- Gerado por scripts/update_projects.py — não edite à mão. -->
 
 <p align="center">
+  <a href="https://github.com/vitorbatista-hub/SLMs-SAEB"><img src="./assets/projects/vitorbatista-hub-slms-saeb-58983838.svg" width="88%" alt="SLMs-SAEB — projeto no GitHub" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/vitorbatista-hub/AppRotinaAcademica"><img src="./assets/projects/vitorbatista-hub-approtinaacademica-bf91dc4b.svg" width="88%" alt="AppRotinaAcademica — Aplicativo mobile para organizar a rotina acadêmica de estudantes, desenvolvido com React Native, Expo (SDK 57) e Expo Router como trabalho da disciplina Tópicos Especiais em Sistemas de Informação." /></a>
 </p>
 
