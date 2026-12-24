@@ -60,7 +60,7 @@ Meu foco hoje:
 <!-- Gerado por scripts/update_projects.py — não edite à mão. -->
 
 <p align="center">
-  <a href="https://github.com/vitorbatista-hub/SLMs-SAEB"><img src="./assets/projects/vitorbatista-hub-slms-saeb-58983838.svg" width="88%" alt="SLMs-SAEB — projeto no GitHub" /></a>
+  <a href="https://github.com/vitorbatista-hub/SLMs-SAEB"><img src="./assets/projects/vitorbatista-hub-slms-saeb-275d881c.svg" width="88%" alt="SLMs-SAEB — projeto no GitHub" /></a>
 </p>
 
 <p align="center">
